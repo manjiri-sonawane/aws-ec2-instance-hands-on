@@ -2,7 +2,7 @@
 
 **Module:** AWS EC2 – Elastic Compute Cloud  
 **Date Completed:** November 2026  
-**Author:** [Manjiri Sonawane] — [github.com/manjiri-sonawane](https://github.com/manjiri-sonawane)
+**Author:** Manjiri Sonawane — [GitHub Profile](https://github.com/manjiri-sonawane)
 
 ---
 

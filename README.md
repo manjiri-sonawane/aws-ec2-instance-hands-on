@@ -76,4 +76,4 @@ I explored EC2 instance configuration, selected an Amazon Machine Image (AMI), c
 
 ---
 
-*Built as part of my AWS and DevOps learning journey at [ClouderWay Academy](https://clouderway.com).*
+*Built as part of my AWS and DevOps learning journey at ClouderWay Academy*
